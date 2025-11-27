@@ -5,8 +5,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5001
+          "Host": "iam-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/authentication/{everything}",
@@ -20,8 +20,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5001
+          "Host": "iam-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/users/{everything}",
@@ -37,11 +37,41 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5002
+          "Host": "profiles-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/profiles/{everything}",
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "RouteMetadata": {
+        "Service": "Profiles"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/owners/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "profiles-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/owners/{everything}",
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "RouteMetadata": {
+        "Service": "Profiles"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/providers/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "profiles-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/providers/{everything}",
       "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
       "RouteMetadata": {
         "Service": "Profiles"
@@ -54,8 +84,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5003
+          "Host": "equipment-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/equipments/{everything}",
@@ -69,8 +99,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5003
+          "Host": "equipment-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/rental-equipment/{everything}",
@@ -84,8 +114,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5003
+          "Host": "equipment-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/equipment/{everything}",
@@ -101,8 +131,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5004
+          "Host": "workorders-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/work-orders/{everything}",
@@ -116,8 +146,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5004
+          "Host": "workorders-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/technicians/{everything}",
@@ -133,8 +163,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5005
+          "Host": "servicerequests-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/service-requests/{everything}",
@@ -150,8 +180,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5006
+          "Host": "subscriptions-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/subscriptions/{everything}",
@@ -165,8 +195,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5006
+          "Host": "subscriptions-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/payments/{everything}",
@@ -182,8 +212,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5007
+          "Host": "notifications-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/notifications/{everything}",
@@ -199,8 +229,8 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 5008
+          "Host": "analytics-service",
+          "Port": 8080
         }
       ],
       "UpstreamPathTemplate": "/api/v1/analytics/{everything}",
