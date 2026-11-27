@@ -10,7 +10,13 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/authentication/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "IAM"
       }
@@ -25,13 +31,17 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/users/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "IAM"
       }
     },
-
-
     {
       "DownstreamPathTemplate": "/api/v1/profiles/{everything}",
       "DownstreamScheme": "http",
@@ -42,7 +52,13 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/profiles/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "Profiles"
       }
@@ -57,7 +73,13 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/owners/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "Profiles"
       }
@@ -72,13 +94,17 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/providers/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "Profiles"
       }
     },
-
-
     {
       "DownstreamPathTemplate": "/api/v1/equipments/{everything}",
       "DownstreamScheme": "http",
@@ -89,7 +115,13 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/equipments/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "Equipment"
       }
@@ -104,28 +136,17 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/rental-equipment/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
-      "RouteMetadata": {
-        "Service": "Equipment"
-      }
-    },
-    {
-      "DownstreamPathTemplate": "/api/v1/equipment/{everything}",
-      "DownstreamScheme": "http",
-      "DownstreamHostAndPorts": [
-        {
-          "Host": "equipment-service",
-          "Port": 8080
-        }
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
       ],
-      "UpstreamPathTemplate": "/api/v1/equipment/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
       "RouteMetadata": {
         "Service": "Equipment"
       }
     },
-
-
     {
       "DownstreamPathTemplate": "/api/v1/work-orders/{everything}",
       "DownstreamScheme": "http",
@@ -136,7 +157,13 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/work-orders/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "WorkOrders"
       }
@@ -151,13 +178,17 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/technicians/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "WorkOrders"
       }
     },
-
-
     {
       "DownstreamPathTemplate": "/api/v1/service-requests/{everything}",
       "DownstreamScheme": "http",
@@ -168,13 +199,17 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/service-requests/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "ServiceRequests"
       }
     },
-
-
     {
       "DownstreamPathTemplate": "/api/v1/subscriptions/{everything}",
       "DownstreamScheme": "http",
@@ -185,7 +220,13 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/subscriptions/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "Subscriptions"
       }
@@ -200,30 +241,17 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/payments/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "Subscriptions"
       }
     },
-
-
-    {
-      "DownstreamPathTemplate": "/api/v1/notifications/{everything}",
-      "DownstreamScheme": "http",
-      "DownstreamHostAndPorts": [
-        {
-          "Host": "notifications-service",
-          "Port": 8080
-        }
-      ],
-      "UpstreamPathTemplate": "/api/v1/notifications/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
-      "RouteMetadata": {
-        "Service": "Notifications"
-      }
-    },
-
-
     {
       "DownstreamPathTemplate": "/api/v1/analytics/{everything}",
       "DownstreamScheme": "http",
@@ -234,14 +262,102 @@
         }
       ],
       "UpstreamPathTemplate": "/api/v1/analytics/{everything}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ],
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
       "RouteMetadata": {
         "Service": "Analytics"
       }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/notifications/unread-count",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "notifications-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/notifications/unread-count",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
+      "RouteMetadata": {
+        "Service": "Notifications"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/notifications/read-all",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "notifications-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/notifications/read-all",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
+      "RouteMetadata": {
+        "Service": "Notifications"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/notifications/{notificationId}/read",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "notifications-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/notifications/{notificationId}/read",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
+      "RouteMetadata": {
+        "Service": "Notifications"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/notifications/in-app/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "notifications-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/notifications/in-app/{everything}",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "PATCH"
+      ],
+      "RouteMetadata": {
+        "Service": "Notifications"
+      }
     }
   ],
-
-
   "GlobalConfiguration": {
     "BaseUrl": "http://localhost:8080",
     "RequestIdKey": "OsitoPolar-RequestId"
