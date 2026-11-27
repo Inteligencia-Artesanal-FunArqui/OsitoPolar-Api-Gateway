@@ -270,6 +270,40 @@
       }
     },
     {
+      "DownstreamPathTemplate": "/api/v1/analytics/models",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "analytics-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/analytics/models",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "RouteMetadata": {
+        "Service": "Analytics"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/analytics/models/retrain",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "analytics-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/analytics/models/retrain",
+      "UpstreamHttpMethod": [
+        "POST"
+      ],
+      "RouteMetadata": {
+        "Service": "Analytics"
+      }
+    },
+    {
       "DownstreamPathTemplate": "/api/v1/analytics/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
