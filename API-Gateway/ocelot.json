@@ -19,6 +19,11 @@
       ],
       "RouteMetadata": {
         "Service": "IAM"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -40,6 +45,11 @@
       ],
       "RouteMetadata": {
         "Service": "IAM"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -61,6 +71,11 @@
       ],
       "RouteMetadata": {
         "Service": "Profiles"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -82,6 +97,11 @@
       ],
       "RouteMetadata": {
         "Service": "Profiles"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -103,6 +123,11 @@
       ],
       "RouteMetadata": {
         "Service": "Profiles"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -124,6 +149,11 @@
       ],
       "RouteMetadata": {
         "Service": "Equipment"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -145,6 +175,11 @@
       ],
       "RouteMetadata": {
         "Service": "Equipment"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -166,6 +201,11 @@
       ],
       "RouteMetadata": {
         "Service": "WorkOrders"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -187,6 +227,11 @@
       ],
       "RouteMetadata": {
         "Service": "WorkOrders"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -208,6 +253,11 @@
       ],
       "RouteMetadata": {
         "Service": "ServiceRequests"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -229,6 +279,11 @@
       ],
       "RouteMetadata": {
         "Service": "Subscriptions"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -250,6 +305,11 @@
       ],
       "RouteMetadata": {
         "Service": "Subscriptions"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -267,6 +327,11 @@
       ],
       "RouteMetadata": {
         "Service": "Analytics"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -284,6 +349,11 @@
       ],
       "RouteMetadata": {
         "Service": "Analytics"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -301,6 +371,11 @@
       ],
       "RouteMetadata": {
         "Service": "Analytics"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -322,6 +397,11 @@
       ],
       "RouteMetadata": {
         "Service": "Analytics"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -343,6 +423,11 @@
       ],
       "RouteMetadata": {
         "Service": "Notifications"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -364,6 +449,11 @@
       ],
       "RouteMetadata": {
         "Service": "Notifications"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -385,6 +475,11 @@
       ],
       "RouteMetadata": {
         "Service": "Notifications"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -406,6 +501,11 @@
       ],
       "RouteMetadata": {
         "Service": "Notifications"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -427,6 +527,11 @@
       ],
       "RouteMetadata": {
         "Service": "Notifications"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -444,6 +549,11 @@
       ],
       "RouteMetadata": {
         "Service": "Notifications"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -465,6 +575,11 @@
       ],
       "RouteMetadata": {
         "Service": "WorkOrders"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -482,6 +597,11 @@
       ],
       "RouteMetadata": {
         "Service": "IAM"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -503,6 +623,11 @@
       ],
       "RouteMetadata": {
         "Service": "WorkOrders"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -524,6 +649,11 @@
       ],
       "RouteMetadata": {
         "Service": "WorkOrders"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -541,6 +671,11 @@
       ],
       "RouteMetadata": {
         "Service": "Equipment"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -558,6 +693,11 @@
       ],
       "RouteMetadata": {
         "Service": "Equipment"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -575,6 +715,11 @@
       ],
       "RouteMetadata": {
         "Service": "Equipment"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -592,6 +737,11 @@
       ],
       "RouteMetadata": {
         "Service": "Equipment"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -613,6 +763,11 @@
       ],
       "RouteMetadata": {
         "Service": "Subscriptions"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -634,6 +789,11 @@
       ],
       "RouteMetadata": {
         "Service": "Subscriptions"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -655,6 +815,11 @@
       ],
       "RouteMetadata": {
         "Service": "Subscriptions"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -676,6 +841,11 @@
       ],
       "RouteMetadata": {
         "Service": "Subscriptions"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -697,6 +867,11 @@
       ],
       "RouteMetadata": {
         "Service": "Subscriptions"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -718,6 +893,11 @@
       ],
       "RouteMetadata": {
         "Service": "Subscriptions"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     },
     {
@@ -739,6 +919,11 @@
       ],
       "RouteMetadata": {
         "Service": "Subscriptions"
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 15000,
+        "TimeoutValue": 30000
       }
     }
   ],
