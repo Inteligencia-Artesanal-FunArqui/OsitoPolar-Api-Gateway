@@ -356,6 +356,339 @@
       "RouteMetadata": {
         "Service": "Notifications"
       }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/notifications",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "notifications-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/notifications",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "Notifications"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/notifications/{notificationId}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "notifications-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/notifications/{notificationId}",
+      "UpstreamHttpMethod": [
+        "PATCH"
+      ],
+      "RouteMetadata": {
+        "Service": "Notifications"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/technician/me/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "workorders-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/technician/me/{everything}",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "WorkOrders"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/contact",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "iam-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/contact",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "RouteMetadata": {
+        "Service": "IAM"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/work-orders",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "workorders-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/workOrders",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "WorkOrders"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/work-orders/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "workorders-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/workOrders/{everything}",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "WorkOrders"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/rental-equipment",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "equipment-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/rentalEquipment",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "RouteMetadata": {
+        "Service": "Equipment"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/rental-equipment/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "equipment-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/rentalEquipment/{everything}",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "RouteMetadata": {
+        "Service": "Equipment"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/rental-equipment/pricing",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "equipment-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/rentalPricing",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "RouteMetadata": {
+        "Service": "Equipment"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/rental-equipment/requests/mine",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "equipment-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/rentalRequests",
+      "UpstreamHttpMethod": [
+        "GET"
+      ],
+      "RouteMetadata": {
+        "Service": "Equipment"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/plans",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "subscriptions-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/plans",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "Subscriptions"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/plans/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "subscriptions-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/plans/{everything}",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "Subscriptions"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/payment-history",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "subscriptions-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/payment-history",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "Subscriptions"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/payment-history/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "subscriptions-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/payment-history/{everything}",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "Subscriptions"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/service-payments",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "subscriptions-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/service-payments",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "Subscriptions"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/service-payments/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "subscriptions-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/service-payments/{everything}",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "Subscriptions"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/v1/payments",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "subscriptions-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/payments",
+      "UpstreamHttpMethod": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "RouteMetadata": {
+        "Service": "Subscriptions"
+      }
     }
   ],
   "GlobalConfiguration": {
