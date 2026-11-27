@@ -253,6 +253,23 @@
       }
     },
     {
+      "DownstreamPathTemplate": "/api/v1/analytics/readings:batch",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "analytics-service",
+          "Port": 8080
+        }
+      ],
+      "UpstreamPathTemplate": "/api/v1/analytics/readings:batch",
+      "UpstreamHttpMethod": [
+        "POST"
+      ],
+      "RouteMetadata": {
+        "Service": "Analytics"
+      }
+    },
+    {
       "DownstreamPathTemplate": "/api/v1/analytics/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
