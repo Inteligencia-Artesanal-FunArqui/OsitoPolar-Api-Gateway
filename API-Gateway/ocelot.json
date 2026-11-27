@@ -745,58 +745,6 @@
       }
     },
     {
-      "DownstreamPathTemplate": "/api/v1/plans",
-      "DownstreamScheme": "http",
-      "DownstreamHostAndPorts": [
-        {
-          "Host": "subscriptions-service",
-          "Port": 8080
-        }
-      ],
-      "UpstreamPathTemplate": "/api/v1/plans",
-      "UpstreamHttpMethod": [
-        "GET",
-        "POST",
-        "PUT",
-        "PATCH",
-        "DELETE"
-      ],
-      "RouteMetadata": {
-        "Service": "Subscriptions"
-      },
-      "QoSOptions": {
-        "ExceptionsAllowedBeforeBreaking": 5,
-        "DurationOfBreak": 15000,
-        "TimeoutValue": 30000
-      }
-    },
-    {
-      "DownstreamPathTemplate": "/api/v1/plans/{everything}",
-      "DownstreamScheme": "http",
-      "DownstreamHostAndPorts": [
-        {
-          "Host": "subscriptions-service",
-          "Port": 8080
-        }
-      ],
-      "UpstreamPathTemplate": "/api/v1/plans/{everything}",
-      "UpstreamHttpMethod": [
-        "GET",
-        "POST",
-        "PUT",
-        "PATCH",
-        "DELETE"
-      ],
-      "RouteMetadata": {
-        "Service": "Subscriptions"
-      },
-      "QoSOptions": {
-        "ExceptionsAllowedBeforeBreaking": 5,
-        "DurationOfBreak": 15000,
-        "TimeoutValue": 30000
-      }
-    },
-    {
       "DownstreamPathTemplate": "/api/v1/payment-history",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
