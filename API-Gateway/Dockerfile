@@ -7,10 +7,10 @@ EXPOSE 8081
 FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
-COPY ["API-Gateway/API-Gateway.csproj", "API-Gateway/"]
-RUN dotnet restore "API-Gateway/API-Gateway.csproj"
-COPY . .
-WORKDIR "/src/API-Gateway"
+COPY ["OsitoPolar.ApiGateway/API-Gateway/API-Gateway/API-Gateway.csproj", "OsitoPolar.ApiGateway/API-Gateway/API-Gateway/"]
+RUN dotnet restore "OsitoPolar.ApiGateway/API-Gateway/API-Gateway/API-Gateway.csproj"
+COPY OsitoPolar.ApiGateway/API-Gateway/API-Gateway/ OsitoPolar.ApiGateway/API-Gateway/API-Gateway/
+WORKDIR "/src/OsitoPolar.ApiGateway/API-Gateway/API-Gateway"
 RUN dotnet build "API-Gateway.csproj" -c $BUILD_CONFIGURATION -o /app/build
 
 FROM build AS publish
